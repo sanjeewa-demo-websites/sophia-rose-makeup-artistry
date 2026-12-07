@@ -6,7 +6,7 @@ export function Hero() {
   const image = homepageImageSlots[0];
 
   return (
-    <section id="home" className="hero-section" aria-labelledby="hero-heading">
+    <section id="home" tabIndex={-1} className="hero-section" aria-labelledby="hero-heading">
       <div className="hero-panel">
         <div className="hero-copy">
           <div className="eyebrow"><span /> Independent makeup artistry</div>
@@ -16,7 +16,7 @@ export function Hero() {
           <div className="hero-caption"><span /><span>Bridal · Soft glam · Editorial</span></div>
         </div>
         <div className="hero-visual">
-          <EditorialImage image={image} sizes="(max-width: 767px) 100vw, 53vw" priority className="hero-image" />
+          <EditorialImage image={image} sizes="(max-width: 767px) 92vw, (max-width: 1440px) 47vw, 676px" priority className="hero-image" />
           <div className="image-index" aria-hidden="true">THE BEAUTY EDIT <span>01</span></div>
         </div>
       </div>

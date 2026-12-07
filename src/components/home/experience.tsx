@@ -2,7 +2,7 @@ import { experienceSteps } from "@/content/home";
 
 export function Experience() {
   return (
-    <section id="experience" className="experience-section" aria-labelledby="experience-heading">
+    <section id="experience" tabIndex={-1} className="experience-section" aria-labelledby="experience-heading">
       <div className="experience-inner">
         <div className="experience-heading">
           <div className="eyebrow"><span /> The experience</div>

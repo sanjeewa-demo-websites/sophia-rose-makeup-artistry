@@ -1,7 +1,7 @@
-# Handoff: Chat 3 → Chat 4
+# Handoff: Homepage frontend complete
 
-Homepage is complete. Preserve its current editorial luxury design; refine spacing, typography, responsiveness, interactions, accessibility, SEO and performance only where justified. Verify all links, mobile menu, gallery filters/viewer and demo inquiry form. Test representative widths 320, 390, 768, 1024, 1440 and large desktop. Run lint, typecheck and production build; capture updated previews.
+The four-chat homepage milestone is finished locally. Preserve the final editorial design and use the existing component/content structure. Run npm ci, npm run dev, npm run lint, npm run typecheck and npm run build from the project folder.
 
-Do not create separate pages, CMS, live booking backend or production deployment yet. Keep robots noindex for staging. All eleven portraits are fictional generated demo assets, and testimonial is explicitly an example. Remove demo content and connect verified artist information before any real commercial launch. Review ESLint 9 compatibility before any upgrade.
+All eleven portraits and the example testimonial are illustrative demo content; the inquiry form sends/stores nothing. Keep noindex until approved production launch. Set SITE_URL only to a verified deployment URL; the public domain, approved imagery, customer reviews, contact details, privacy policy, CMS and real inquiry delivery remain future scope.
 
-GitHub remains inaccessible; reconcile with remote before pushing. Local dev only; main untouched.
+See docs/qa/FINAL-HOMEPAGE-REVIEW.md for validation and compatibility notes. GitHub access still returns 404. Reconcile the actual remote history before pushing to dev; no merge into main without approval.

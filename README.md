@@ -1,6 +1,6 @@
 # Sophia Rose Makeup Artistry
 
-Luxury editorial makeup artist portfolio. Phase 3 completes the frontend homepage: navigation, hero, introduction, services, interactive portfolio, experience, example testimonial, demo booking inquiry and footer. Phase 4 is final polish and quality assurance.
+Luxury editorial makeup artist portfolio. All four homepage frontend phases are complete locally: navigation, hero, introduction, services, interactive portfolio, experience, example testimonial, demo inquiry, footer and final polish. See `docs/qa/FINAL-HOMEPAGE-REVIEW.md` for testing and limitations.
 
 ## Run locally
 
@@ -40,3 +40,7 @@ The preview is marked noindex until production approval. Do not add private cred
 
 Develop on `dev`; never merge into `main` without approval.
 This checkpoint is local because the target GitHub repository was not accessible during phase 1. It must be reconciled with the actual remote contents before pushing.
+
+## Deployment readiness
+
+This is a demo frontend, not a live booking website. Noindex stays enabled. Optionally set `SITE_URL` to the verified deployment URL to populate canonical and social image metadata. CMS, booking backend, production deployment and replacing illustrative content are future scope.

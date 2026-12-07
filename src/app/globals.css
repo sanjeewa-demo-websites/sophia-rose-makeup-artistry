@@ -296,3 +296,15 @@ body {
   .portfolio-filters button { padding-inline:.55rem; }
 }
 .footer-up-arrow { display:inline-flex; vertical-align:middle; margin-left:.2rem; transform:rotate(-90deg); }
+
+/* Final accessibility and touch refinements. */
+html:has(.portfolio-dialog[open]) { overflow: hidden; }
+main[tabindex="-1"]:focus, main section[tabindex="-1"]:focus { outline: none; }
+@media (max-width: 767px) {
+  .booking-form input, .booking-form textarea, .booking-form select { font-size: 1rem; }
+  .footer-navigation { gap: .2rem 1rem; }
+  .footer-navigation a, .footer-link, .footer-bottom a {
+    display: inline-flex; align-items: center; min-height: 44px;
+  }
+  .footer-link { min-width: 44px; }
+}

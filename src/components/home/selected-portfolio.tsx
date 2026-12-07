@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import { portfolioItems, type PortfolioCategory, type PortfolioItem } from "@/content/home";
+import { portfolioItems, type PortfolioItem } from "@/content/home";
 
 const filters = ["All looks", "Bridal", "Soft Glam", "Editorial"] as const;
 type Filter = (typeof filters)[number];
@@ -13,7 +13,7 @@ export function SelectedPortfolio() {
   const dialog = useRef<HTMLDialogElement>(null);
   const trigger = useRef<HTMLButtonElement | null>(null);
   const closeButton = useRef<HTMLButtonElement>(null);
-  const items = filter === "All looks" ? portfolioItems : portfolioItems.filter((item) => item.category === filter as PortfolioCategory);
+  const items = filter === "All looks" ? portfolioItems : portfolioItems.filter((item) => item.category === filter);
 
   useEffect(() => {
     const modal = dialog.current;
@@ -40,7 +40,7 @@ export function SelectedPortfolio() {
   }
 
   return (
-    <section id="portfolio" className="portfolio-section" aria-labelledby="portfolio-heading">
+    <section id="portfolio" tabIndex={-1} className="portfolio-section" aria-labelledby="portfolio-heading">
       <div className="portfolio-heading">
         <div className="eyebrow centered-eyebrow"><span /> The beauty edit <span /></div>
         <h2 id="portfolio-heading">A collection of <em>beautiful moments.</em></h2>
@@ -61,7 +61,7 @@ export function SelectedPortfolio() {
               onClick={(event) => { trigger.current = event.currentTarget; setSelected(item); }}
               aria-label={`View ${item.title} — ${item.category}`}
             >
-              <Image src={item.path} alt={item.alt} fill sizes="(max-width: 600px) 50vw, 30vw" />
+              <Image src={item.path} alt={item.alt} fill sizes="(max-width: 767px) 44vw, (max-width: 1440px) 29vw, 415px" />
               <span className="portfolio-expand" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.2"><path d="M3 6V3h3M10 3h3v3M13 10v3h-3M6 13H3v-3" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
             </button>
             <figcaption><span>{item.title}</span><small>0{index + 1} / {item.category}</small></figcaption>
@@ -75,7 +75,7 @@ export function SelectedPortfolio() {
         aria-label="Portfolio photo viewer"
         onClose={clearSelection}
         onClick={(event) => { if (event.target === event.currentTarget) closeGallery(); }}
-        onKeyDown={(event) => { if (event.key === "ArrowLeft") move(-1); if (event.key === "ArrowRight") move(1); }}
+        onKeyDown={(event) => { if (event.key === "ArrowLeft") { event.preventDefault(); move(-1); } if (event.key === "ArrowRight") { event.preventDefault(); move(1); } }}
       >
         {selected && <div className="dialog-content">
           <div className="dialog-heading"><span>{selected.category}</span><button type="button" ref={closeButton} aria-label="Close photo viewer" onClick={closeGallery}>Close <span aria-hidden="true">×</span></button></div>

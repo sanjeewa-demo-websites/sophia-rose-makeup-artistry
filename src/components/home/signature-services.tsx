@@ -9,7 +9,7 @@ const serviceDetails = [
 
 export function SignatureServices() {
   return (
-    <section id="services" className="services-section" aria-labelledby="services-heading">
+    <section id="services" tabIndex={-1} className="services-section" aria-labelledby="services-heading">
       <div className="services-inner">
         <div className="services-heading">
           <div>
@@ -22,7 +22,7 @@ export function SignatureServices() {
           {services.map((service, index) => (
             <article key={service.id} className="service-card">
               <div className="service-card-visual">
-                <EditorialImage image={homepageImageSlots[index + 2]} sizes="(max-width: 600px) 90vw, (max-width: 900px) 45vw, 30vw" className="service-image" />
+                <EditorialImage image={homepageImageSlots[index + 2]} sizes="(max-width: 520px) 90vw, (max-width: 767px) 43vw, (max-width: 1440px) 29vw, 407px" className="service-image" />
                 <span className="service-index" aria-hidden="true">0{index + 1}</span>
               </div>
               <div className="service-title"><h3>{service.name}</h3><span aria-hidden="true">/</span></div>
