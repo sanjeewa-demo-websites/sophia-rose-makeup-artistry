@@ -4,14 +4,14 @@ Luxury editorial makeup artist portfolio. All four homepage frontend phases are 
 
 ## Site routes
 
-Chat 5 establishes six real Next.js routes. The approved homepage stays intact; Chat 6 completes the dedicated About page. Chat 7 completes the dedicated Services catalogue. Portfolio, Bridal and Contact remain editorial previews to be completed in Chats 8–10. The header and footer are shared across every route.
+Chat 5 establishes six real Next.js routes. The approved homepage stays intact; Chat 6 completes the dedicated About page. Chat 7 completes the dedicated Services catalogue. Chat 8 completes the dedicated Portfolio and interactive gallery. Bridal and Contact remain editorial previews to be completed in Chats 9–10. The header and footer are shared across every route.
 
 | Route | Scope |
 | --- | --- |
 | `/` | Approved homepage |
 | `/about` | Dedicated premium About page |
 | `/services` | Dedicated signature services catalogue |
-| `/portfolio` | Gallery preview |
+| `/portfolio` | Dedicated nine-look portfolio with filters and image viewer |
 | `/bridal` | Bridal experience preview |
 | `/contact` | Contact and demo-inquiry entry point |
 
@@ -24,7 +24,7 @@ npm ci
 npm run dev
 ```
 
-Open http://localhost:3000. The initial route shows the complete frontend homepage; the main navigation opens the finished About and Services pages and three additional preview pages. Booking inquiries are demonstration-only: the form does not send or store information.
+Open http://localhost:3000. The initial route shows the complete frontend homepage; the main navigation opens the finished About, Services and Portfolio pages and two additional preview pages. Booking inquiries are demonstration-only: the form does not send or store information.
 
 ## Quality checks
 

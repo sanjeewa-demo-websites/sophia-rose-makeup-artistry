@@ -14,19 +14,6 @@ export type EditorialPageContent = {
 
 /** Real routes, with curated introductory content until each page's dedicated phase. */
 export const pages = {
-  portfolio: {
-    label: "The beauty edit",
-    title: "A study",
-    accent: "in beauty.",
-    description: "A curated collection of bridal, soft glam and editorial beauty inspiration, celebrating individuality through colour, light and texture.",
-    image: portfolioItems[3],
-    note: "The portfolio · 03",
-    primary: { label: "View selected looks", href: "/#portfolio", description: "Browse and filter the illustrative beauty collection." },
-    related: [
-      { label: "Meet Sophia", href: "/about", description: "Discover the philosophy behind the looks." },
-      { label: "Explore services", href: "/services", description: "Find your own direction." },
-    ],
-  },
   bridal: {
     label: "The bridal experience",
     title: "For the day",

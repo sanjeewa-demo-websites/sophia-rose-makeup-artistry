@@ -15,3 +15,5 @@ Chat 6: completed dedicated About page, including unique editorial composition, 
 Chat 7: dedicated Services page complete, with editorial hero, three service features, inquiry journey, FAQ, and links to Contact and Bridal. Next: Chat 8, dedicated Portfolio.
 
 GitHub remains inaccessible (404); remote branch and push have not been completed. Main untouched.
+
+Chat 8: dedicated Portfolio page complete, with editorial hero, nine curated illustrative portraits, live category filters and accessible enlarged photo viewer. Next: Chat 9, dedicated Bridal Experience.
