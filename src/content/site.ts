@@ -7,10 +7,11 @@ export const site = {
   description:
     "A luxury makeup artistry portfolio for bridal, soft glam, and editorial beauty.",
   navigation: [
-    { label: "Home", href: "#home" },
-    { label: "About", href: "#about" },
-    { label: "Services", href: "#services" },
-    { label: "Portfolio", href: "#portfolio" },
-    { label: "Contact", href: "#contact" },
+    { label: "Home", href: "/" },
+    { label: "About", href: "/about" },
+    { label: "Services", href: "/services" },
+    { label: "Portfolio", href: "/portfolio" },
+    { label: "Bridal", href: "/bridal" },
+    { label: "Contact", href: "/contact" },
   ],
 } as const;

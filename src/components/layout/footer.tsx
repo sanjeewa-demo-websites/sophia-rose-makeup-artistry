@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { site } from "@/content/site";
 import { Arrow } from "@/components/ui/arrow";
 
@@ -7,13 +8,13 @@ export function Footer() {
       <div className="footer-inner">
         <div className="footer-main">
           <div className="footer-brand-group">
-            <a className="footer-brand header-brand" href="#top"><span>{site.artistName}</span>{" "}<small>{site.descriptor}</small></a>
+            <Link className="footer-brand header-brand" href="/"><span>{site.artistName}</span>{" "}<small>{site.descriptor}</small></Link>
             <p>Timeless beauty, naturally yours.</p>
           </div>
           <nav aria-label="Footer navigation" className="footer-navigation">
-            {site.navigation.map(({ href, label }) => <a key={href} href={href}>{label}</a>)}
+            {site.navigation.map(({ href, label }) => <Link key={href} href={href}>{label}</Link>)}
           </nav>
-          <a className="footer-link" href="#contact">Let&apos;s connect <Arrow diagonal /></a>
+          <Link className="footer-link" href="/contact">Let&apos;s connect <Arrow diagonal /></Link>
         </div>
         <div className="footer-bottom">
           <p>© {new Date().getFullYear()} Sophia Rose Makeup Artistry.</p>

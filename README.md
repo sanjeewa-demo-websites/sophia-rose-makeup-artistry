@@ -2,6 +2,19 @@
 
 Luxury editorial makeup artist portfolio. All four homepage frontend phases are complete locally: navigation, hero, introduction, services, interactive portfolio, experience, example testimonial, demo inquiry, footer and final polish. See `docs/qa/FINAL-HOMEPAGE-REVIEW.md` for testing and limitations.
 
+## Site routes
+
+Chat 5 establishes six real Next.js routes. The approved homepage stays intact; About, Services, Portfolio, Bridal and Contact are coherent editorial previews, to be completed one page at a time in Chats 6–10. The header and footer are shared across every route.
+
+| Route | Scope |
+| --- | --- |
+| `/` | Approved homepage |
+| `/about` | Artist introduction preview |
+| `/services` | Signature services preview |
+| `/portfolio` | Gallery preview |
+| `/bridal` | Bridal experience preview |
+| `/contact` | Contact and demo-inquiry entry point |
+
 ## Run locally
 
 Requirements: Node.js 20.9+ (use a maintained LTS release), npm.
@@ -11,7 +24,7 @@ npm ci
 npm run dev
 ```
 
-Open http://localhost:3000. The initial route shows the complete frontend homepage. Booking inquiries are demonstration-only: the form does not send or store information.
+Open http://localhost:3000. The initial route shows the complete frontend homepage; the main navigation opens the five additional preview pages. Booking inquiries are demonstration-only: the form does not send or store information.
 
 ## Quality checks
 
@@ -26,7 +39,10 @@ npm run build
 - `src/app`: App Router, metadata, global design tokens, favicon.
 - `src/components/brand`: reusable brand components.
 - `src/components/ui`: shared layout primitives.
-- `src/components/home`: planned homepage sections.
+- `src/components/home`: approved homepage sections.
+- `src/components/layout`: shared header and footer.
+- `src/components/pages`: reusable editorial page foundation.
+- `src/lib/metadata.ts`: route-specific metadata.
 - `src/content`: typed, replaceable frontend content and image roles.
 - `public/brand`: SVG brand assets.
 - `public/images/home`: approved photography location.

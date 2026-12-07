@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Arrow } from "@/components/ui/arrow";
 import { site } from "@/content/site";
@@ -7,25 +9,28 @@ import { site } from "@/content/site";
 const visibleLinks = site.navigation;
 
 export function Header() {
-  const [open, setOpen] = useState(false);
+  const pathname = usePathname();
+  const [menu, setMenu] = useState({ open: false, path: pathname });
+  const open = menu.open && menu.path === pathname;
+  const setOpen = (value: boolean) => setMenu({ open: value, path: pathname });
   const menuButton = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     if (!open) return;
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
-        setOpen(false);
+        setMenu({ open: false, path: pathname });
         menuButton.current?.focus();
       }
     };
     document.addEventListener("keydown", onKeyDown);
     return () => document.removeEventListener("keydown", onKeyDown);
-  }, [open]);
+  }, [open, pathname]);
 
   useEffect(() => {
-    const desktop = window.matchMedia("(min-width: 768px)");
+    const desktop = window.matchMedia("(min-width: 1024px)");
     const closeOnDesktop = (event: MediaQueryListEvent) => {
-      if (event.matches) setOpen(false);
+      if (event.matches) setMenu((previous) => ({ ...previous, open: false }));
     };
     desktop.addEventListener("change", closeOnDesktop);
     return () => desktop.removeEventListener("change", closeOnDesktop);
@@ -33,21 +38,21 @@ export function Header() {
 
   function navigateFromMenu(href: string) {
     setOpen(false);
-    document.querySelector<HTMLElement>(href)?.focus({ preventScroll: true });
+    if (href === pathname) menuButton.current?.focus();
   }
 
   return (
     <header id="top" className="site-header">
       <a className="skip-link" href="#main-content">Skip to content</a>
       <div className="site-header-inner">
-        <a className="header-brand" href="#top" onClick={() => setOpen(false)}>
+        <Link className="header-brand" href="/" onClick={() => setOpen(false)}>
           <span>{site.artistName}</span>{" "}
           <small>{site.descriptor}</small>
-        </a>
+        </Link>
         <nav className="desktop-navigation" aria-label="Main navigation">
-          {visibleLinks.map(({ label, href }) => <a key={href} href={href}>{label}</a>)}
+          {visibleLinks.map(({ label, href }) => <Link key={href} href={href} aria-current={pathname === href ? "page" : undefined}>{label}</Link>)}
         </nav>
-        <a className="header-cta" href="#contact">Book your experience <Arrow diagonal /></a>
+        <Link className="header-cta" href="/contact">Book your experience <Arrow diagonal /></Link>
         <button
           ref={menuButton}
           className="mobile-menu-toggle"
@@ -55,7 +60,7 @@ export function Header() {
           aria-expanded={open}
           aria-controls="mobile-navigation"
           aria-label={open ? "Close menu" : "Open menu"}
-          onClick={() => setOpen((value) => !value)}
+          onClick={() => setOpen(!open)}
         >
           <span className={open ? "menu-icon is-open" : "menu-icon"} aria-hidden="true"><i /><i /></span>
           <span>{open ? "Close" : "Menu"}</span>
@@ -63,11 +68,11 @@ export function Header() {
       </div>
       <nav id="mobile-navigation" className="mobile-navigation" aria-label="Mobile navigation" hidden={!open}>
         {visibleLinks.map(({ label, href }, index) => (
-          <a key={href} href={href} onClick={() => navigateFromMenu(href)}>
+          <Link key={href} href={href} aria-current={pathname === href ? "page" : undefined} onClick={() => navigateFromMenu(href)}>
             <span>{label}</span><small aria-hidden="true">0{index + 1}</small>
-          </a>
+          </Link>
         ))}
-        <a className="mobile-services-link" href="#contact" onClick={() => navigateFromMenu("#contact")}>Book your experience <Arrow diagonal /></a>
+        <Link className="mobile-services-link" href="/contact" onClick={() => navigateFromMenu("/contact")}>Book your experience <Arrow diagonal /></Link>
       </nav>
     </header>
   );
