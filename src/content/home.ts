@@ -3,7 +3,7 @@ export type ImageSlot = {
   id: string;
   path: string;
   alt: string;
-  aspectRatio: "3:4" | "4:5" | "4:3";
+  aspectRatio: "3:4" | "4:5" | "4:3" | "3:2";
 };
 
 export const homepageImageSlots = [

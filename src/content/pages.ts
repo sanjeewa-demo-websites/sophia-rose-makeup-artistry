@@ -1,4 +1,4 @@
-import { homepageImageSlots, portfolioItems, type ImageSlot } from "./home";
+import { portfolioItems, type ImageSlot } from "./home";
 
 type PageLink = { label: string; href: string; description: string };
 export type EditorialPageContent = {
@@ -14,19 +14,6 @@ export type EditorialPageContent = {
 
 /** Real routes, with curated introductory content until each page's dedicated phase. */
 export const pages = {
-  services: {
-    label: "The beauty menu",
-    title: "Beauty for",
-    accent: "every occasion.",
-    description: "From timeless bridal radiance to understated soft glam and expressive editorial looks, each experience begins with you.",
-    image: homepageImageSlots[3],
-    note: "The artistry · 02",
-    primary: { label: "Explore signature services", href: "/#services", description: "Discover the three signature styles." },
-    related: [
-      { label: "The bridal experience", href: "/bridal", description: "A considered approach to your wedding day." },
-      { label: "Start a conversation", href: "/contact", description: "Tell me about the occasion you have in mind." },
-    ],
-  },
   portfolio: {
     label: "The beauty edit",
     title: "A study",

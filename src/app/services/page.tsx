@@ -1,16 +1,14 @@
-import { EditorialPage } from "@/components/pages/editorial-page";
-import { pages } from "@/content/pages";
+import { ServicesPage } from "@/components/pages/services/services-page";
+import { serviceHero, servicePage } from "@/content/services";
 import { createPageMetadata } from "@/lib/metadata";
 
-const content = pages.services;
-
 export const metadata = createPageMetadata({
-  title: content.label,
-  description: content.description,
+  title: servicePage.title,
+  description: servicePage.description,
   path: "/services",
-  image: content.image.path,
+  image: serviceHero.path,
 });
 
 export default function Page() {
-  return <EditorialPage content={content} />;
+  return <ServicesPage />;
 }
