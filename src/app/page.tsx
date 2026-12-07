@@ -1,18 +1,17 @@
-import { Wordmark } from "@/components/brand/wordmark";
-import { Container } from "@/components/ui/container";
-import { site } from "@/content/site";
+import { Header } from "@/components/home/header";
+import { Hero } from "@/components/home/hero";
+import { ArtistIntroduction } from "@/components/home/artist-introduction";
+import { SignatureServices } from "@/components/home/signature-services";
 
 export default function Home() {
   return (
-    <main id="home" className="grid min-h-dvh place-items-center py-16">
-      <Container className="text-center">
-        <Wordmark />
-        <div className="mx-auto my-10 h-px w-20 bg-mocha/60" aria-hidden="true" />
-        <p className="font-display text-3xl font-medium italic sm:text-4xl">{site.tagline}</p>
-        <p className="mx-auto mt-5 max-w-sm text-sm leading-relaxed text-muted">
-          A new experience is taking shape. Website foundation preview.
-        </p>
-      </Container>
-    </main>
+    <>
+      <Header />
+      <main id="main-content">
+        <Hero />
+        <ArtistIntroduction />
+        <SignatureServices />
+      </main>
+    </>
   );
 }

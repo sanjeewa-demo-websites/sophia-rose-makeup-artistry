@@ -1,5 +1,7 @@
-# Handoff: Chat 1 → Chat 2
+# Handoff: Chat 2 → Chat 3
 
-Use existing tokens and content modules. Build the real homepage header, hero, artist introduction, and signature services. Use original or licensed photos, check image crops, avoid fabricated experience or credentials, and use accessible navigation with real section anchors as sections become available.
+Keep the current editorial visual design intact. Add selected portfolio with new distinct imagery, the experience section, testimonials only if real or clearly identified demo content, a booking CTA/contact section and footer. Activate #portfolio and #contact only once implemented; replace the temporary services CTA with the intended booking CTA when the destination exists. Do not invent contact details or represent generated photos as real client work.
 
-Scope remains homepage frontend only; do not integrate Payload, bookings, or separate pages yet. Reconcile local foundation with the actual remote before pushing; only work on dev.
+Current homepage uses Header, Hero, ArtistIntroduction, SignatureServices and EditorialImage components. Use the existing brand tokens and image strategy. Keep responsive checks at 320, 390, 768, 1024 and 1440 px.
+
+Homepage frontend only: no CMS, database, live booking backend, separate pages or deployment. GitHub remains unavailable; reconcile with remote before pushing. Local dev only.

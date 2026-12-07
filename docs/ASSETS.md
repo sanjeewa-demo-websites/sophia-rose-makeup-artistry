@@ -18,4 +18,16 @@
 | editorial | Fashion beauty portrait, considered composition | 3:4 |
 | gallery-01–06 | Six distinct makeup looks with diverse skin tones and styling | 3:4 |
 
-Final images must be original or appropriately licensed. Identify AI-generated photographs as illustrative demo imagery, not client work. Do not publish false credentials, endorsements, or testimonials. No photographs are mounted yet, so the foundation does not contain broken links.
+Final images must be original or appropriately licensed. Identify AI-generated photographs as illustrative demo imagery, not client work. Do not publish false credentials, endorsements, or testimonials. The five phase-2 images are now mounted and verified. Gallery images remain for phase 3.
+
+## Phase 2 demo images
+
+All five are original AI-generated illustrations of fictional people, not actual client work or a verified artist portrait. They have been converted to WebP and resized for the website. Replace them with permission-cleared client images before a real deployment.
+
+| File | Generation brief |
+|---|---|
+| hero.webp | Brunette soft-glam ivory bridal-inspired studio portrait, warm taupe background |
+| artist.webp | Fictional brunette artist holding a brush, black blouse, sunlit studio |
+| bridal.webp | Olive-skinned bride in a veil, champagne eye makeup, ivory daylight |
+| soft-glam.webp | Deep brown skin, peach-bronze makeup, warm taupe silk |
+| editorial.webp | Freckled red-haired fashion model, graphic eyeliner, sculptural ivory garment |
