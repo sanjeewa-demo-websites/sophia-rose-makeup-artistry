@@ -1,16 +1,14 @@
-import { EditorialPage } from "@/components/pages/editorial-page";
-import { pages } from "@/content/pages";
+import { ContactPage } from "@/components/pages/contact/contact-page";
+import { contactImage, contactPage } from "@/content/contact";
 import { createPageMetadata } from "@/lib/metadata";
 
-const content = pages.contact;
-
 export const metadata = createPageMetadata({
-  title: content.label,
-  description: content.description,
+  title: contactPage.title,
+  description: contactPage.description,
   path: "/contact",
-  image: content.image.path,
+  image: contactImage.path,
 });
 
 export default function Page() {
-  return <EditorialPage content={content} />;
+  return <ContactPage />;
 }

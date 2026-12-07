@@ -4,7 +4,7 @@ Luxury editorial makeup artist portfolio. All four homepage frontend phases are 
 
 ## Site routes
 
-Chat 5 establishes six real Next.js routes. The approved homepage stays intact; Chat 6 completes the dedicated About page. Chat 7 completes the dedicated Services catalogue. Chat 8 completes the dedicated Portfolio and interactive gallery. Chat 9 completes the dedicated Bridal Experience. Contact remains an editorial preview to be completed in Chat 10. The header and footer are shared across every route.
+Chat 5 establishes six real Next.js routes. The approved homepage stays intact; Chat 6 completes the dedicated About page. Chat 7 completes the dedicated Services catalogue. Chat 8 completes the dedicated Portfolio and interactive gallery. Chat 9 completes the dedicated Bridal Experience. Chat 10 completes Contact & Booking, finishing all six frontend pages. The header and footer are shared across every route.
 
 | Route | Scope |
 | --- | --- |
@@ -13,7 +13,7 @@ Chat 5 establishes six real Next.js routes. The approved homepage stays intact; 
 | `/services` | Dedicated signature services catalogue |
 | `/portfolio` | Dedicated nine-look portfolio with filters and image viewer |
 | `/bridal` | Dedicated bridal experience, wedding journey and FAQs |
-| `/contact` | Contact and demo-inquiry entry point |
+| `/contact` | Dedicated Contact & Booking with local inquiry validation and editable review |
 
 ## Run locally
 
@@ -24,7 +24,7 @@ npm ci
 npm run dev
 ```
 
-Open http://localhost:3000. The initial route shows the complete frontend homepage; the main navigation opens the finished About, Services, Portfolio and Bridal pages and the remaining Contact preview. Booking inquiries are demonstration-only: the form does not send or store information.
+Open http://localhost:3000. The initial route shows the complete frontend homepage; the main navigation opens the finished About, Services, Portfolio, Bridal and Contact & Booking pages. Booking inquiries are demonstration-only: the form validates sample details and presents an editable local preview without sending, storing or reserving anything.
 
 ## Quality checks
 
@@ -41,8 +41,9 @@ npm run build
 - `src/components/ui`: shared layout primitives.
 - `src/components/home`: approved homepage sections.
 - `src/components/layout`: shared header and footer.
-- `src/components/pages`: reusable editorial page foundation.
+- `src/components/pages`: dedicated route components and reusable editorial styles.
 - `src/lib/metadata.ts`: route-specific metadata.
+- `src/lib/inquiry.ts`: typed inquiry options, normalization and client validation.
 - `src/content`: typed, replaceable frontend content and image roles.
 - `public/brand`: SVG brand assets.
 - `public/images/home`: approved photography location.
