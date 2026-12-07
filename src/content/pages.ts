@@ -14,19 +14,6 @@ export type EditorialPageContent = {
 
 /** Real routes, with curated introductory content until each page's dedicated phase. */
 export const pages = {
-  bridal: {
-    label: "The bridal experience",
-    title: "For the day",
-    accent: "that is yours.",
-    description: "A calm, personal beauty experience for your wedding celebration, with a timeless approach to makeup that still feels like you.",
-    image: portfolioItems[0],
-    note: "The wedding edit · 04",
-    primary: { label: "Explore the experience", href: "/#experience", description: "Get acquainted with the makeup experience." },
-    related: [
-      { label: "Bridal inspiration", href: "/portfolio", description: "Discover the illustrative beauty collection." },
-      { label: "Discuss your wedding", href: "/contact", description: "Begin planning your beauty experience." },
-    ],
-  },
   contact: {
     label: "Let's connect",
     title: "Something",

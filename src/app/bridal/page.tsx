@@ -1,16 +1,14 @@
-import { EditorialPage } from "@/components/pages/editorial-page";
-import { pages } from "@/content/pages";
+import { BridalPage } from "@/components/pages/bridal/bridal-page";
+import { bridalHero, bridalPage } from "@/content/bridal";
 import { createPageMetadata } from "@/lib/metadata";
 
-const content = pages.bridal;
-
 export const metadata = createPageMetadata({
-  title: content.label,
-  description: content.description,
+  title: bridalPage.title,
+  description: bridalPage.description,
   path: "/bridal",
-  image: content.image.path,
+  image: bridalHero.path,
 });
 
 export default function Page() {
-  return <EditorialPage content={content} />;
+  return <BridalPage />;
 }
