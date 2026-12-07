@@ -102,3 +102,19 @@
   .faq { grid-template-columns:1fr; gap:1.5rem; padding:3.8rem 2%; }
   .cta { grid-template-columns:1fr; gap:1.2rem; padding:2.6rem 1.3rem; }
 }
+
+@media (max-width:767px) {
+  .heroIntro > p, .description, .highlights li, .catalogHeader > p,
+  .processHeader > p:last-child, .processGrid li p, .faqIntro > p:not(:first-child),
+  .faqItem > p, .cta > div:last-child > p { font-size:1rem; }
+  .heroFigure figcaption, .serviceFigure figcaption, .occasions { font-size:.75rem; }
+  .textLink { font-size:.875rem; }
+}
+@media (min-width:768px) and (max-width:1023px) {
+  .service, .service.reverse { grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:1.75rem; }
+  .serviceCopy { min-width:0; }
+  .serviceIndex a { padding-inline:.85rem; gap:.6rem; }
+}
+@media (max-width:359px) {
+  .heroHeading h1 { font-size:clamp(3rem,12vw,3.8rem); }
+}

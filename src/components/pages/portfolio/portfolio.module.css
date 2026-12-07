@@ -89,3 +89,29 @@
   .next { grid-column:2; grid-row:2; }
   .viewerCaption h3 { font-size:1.7rem; }
 }
+
+@media (max-width:767px) {
+  .heroCopy > p:not(:first-child), .galleryHeading > p, .cta > div:last-child > p { font-size:1rem; }
+  .heroIndex, .heroFigure figcaption, .caption p, .caption > span, .disclosure { font-size:.75rem; }
+  .textLink, .filters button { font-size:.875rem; }
+  .filters { gap:.25rem; }
+  .filters button { white-space:normal; }
+  .viewerTop button { min-width:64px; justify-content:end; }
+}
+@media (max-width:430px) {
+  .filters { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .caption > div { min-width:0; }
+}
+@media (max-width:359px) {
+  .heroCopy h1 { font-size:clamp(3rem,12vw,3.8rem); }
+}
+@media (max-height:500px) and (orientation:landscape) {
+  .viewer { max-height:96dvh; }
+  .viewerLayout { padding:.55rem; gap:.4rem; }
+  .viewerStage { grid-template-columns:44px minmax(0,1fr) 44px; gap:.5rem; }
+  .viewerImage { grid-column:2; grid-row:1; height:max(8rem,48dvh); }
+  .previous { grid-column:1; grid-row:1; }
+  .next { grid-column:3; grid-row:1; }
+  .viewerStage button { width:44px; height:44px; }
+  .viewerCaption h3 { font-size:1.5rem; }
+}

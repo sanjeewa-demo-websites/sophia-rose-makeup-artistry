@@ -310,3 +310,48 @@ main[tabindex="-1"]:focus, main section[tabindex="-1"]:focus { outline: none; }
   }
   .footer-link { min-width: 44px; }
 }
+
+/* Responsive polish: preserve the editorial identity while improving reflow and touch. */
+main :is(h1,h2,h3) { overflow-wrap: break-word; }
+.primary-link { max-width: 100%; gap: clamp(.75rem, 3vw, 2rem); }
+.primary-link svg, .text-link svg { flex-shrink: 0; }
+.header-cta { min-height: 44px; }
+.site-header-inner > *, .hero-panel > *, .booking-inner > * { min-width: 0; }
+@media (max-width: 1023px) {
+  .booking-form input, .booking-form textarea, .booking-form select { font-size: 1rem; }
+  .booking-form label { font-size: .875rem; }
+  .booking-form-intro p, .booking-feedback { font-size: .875rem; }
+  .text-link { min-height: 44px; align-items: center; }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .hero-panel { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+  .hero-copy { padding: clamp(1.5rem,3.4vw,2.5rem); }
+  .hero-copy h1 { font-size: clamp(2.85rem,5.4vw,4.5rem); }
+  .artist-section { gap: 2.6rem; }
+  .booking-inner { grid-template-columns: minmax(0,.85fr) minmax(0,1.15fr); gap: 2rem; }
+  .booking-field-row { grid-template-columns: 1fr; }
+}
+@media (max-width: 767px) {
+  .hero-copy > p, .artist-copy p, .services-heading p, .portfolio-heading p,
+  .experience-heading p, .experience-steps p, .service-card > p, .booking-copy > p { font-size: 1rem; }
+  .hero-underbar { flex-wrap: wrap; font-size: .65rem; }
+  .hero-underbar-line { min-width: 1rem; }
+  .hero-caption, .artist-note, .portfolio-item figcaption small, .portfolio-disclosure { font-size: .75rem; }
+  .footer-bottom { font-size: .75rem; }
+  .footer-navigation a, .footer-link, .portfolio-filters button, .primary-link, .text-link { font-size: .875rem; }
+  .portfolio-filters button { min-width: 44px; }
+}
+@media (max-width: 359px) {
+  .hero-copy { padding-inline: 1.2rem; }
+  .hero-copy h1 { font-size: clamp(2.65rem,13vw,3rem); }
+  .booking-copy h2 { font-size: clamp(2.65rem,12vw,3.2rem); }
+  .portfolio-filters { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  .portfolio-dialog { max-height: 96dvh; }
+  .dialog-content { padding: .65rem; }
+  .dialog-image { height: max(9rem, 50dvh); }
+}
+@media (hover: none) {
+  .primary-link:hover { transform: none; }
+}

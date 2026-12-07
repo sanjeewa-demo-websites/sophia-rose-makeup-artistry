@@ -92,3 +92,14 @@
   .cta { margin-top:3.5rem; padding:3rem 1.15rem; }
   .actions { gap:.8rem; }
 }
+
+@media (max-width:767px) {
+  .intro, .storyText > p:not(.signature), .studioCopy > p:not(:first-child), .value p,
+  .cta > p:not(:first-child) { font-size:1rem; }
+  .heroFigure figcaption, .studioFigure figcaption, .heroFoot { font-size:.75rem; }
+  .underlinedLink { font-size:.875rem; }
+}
+@media (max-width:359px) {
+  .heroBody h1 { font-size:clamp(3rem,12vw,3.5rem); }
+  .quoteCopy blockquote p { font-size:2.3rem; }
+}

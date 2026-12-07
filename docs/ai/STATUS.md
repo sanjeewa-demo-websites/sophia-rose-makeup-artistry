@@ -21,3 +21,5 @@ Chat 8: dedicated Portfolio page complete, with editorial hero, nine curated ill
 Chat 9: dedicated Bridal Experience page complete, including romantic wedding photography, personalised bridal artistry, four-stage wedding journey, curated bridal inspiration, six FAQs and inquiry links. Next: Chat 10, dedicated Contact & Booking page.
 
 Chat 10: dedicated Contact & Booking page complete locally, including editorial hero, responsive inquiry form, typed validation, editable local review, inquiry journey and FAQs. All six frontend routes are now built. No sending, storage, payment or booking confirmation implemented. Next: Chat 11, full frontend review and polish.
+
+Chat 11 responsive refinement: improved small-screen readability, tablet form layout, gallery filter reflow, landscape viewers and trailing-slash navigation. Lint/typecheck/build passed. Full multi-size browser audit remains limited; private static preview prepared for review. Original repository still local on dev; no public deployment or CMS/booking backend.

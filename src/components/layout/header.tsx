@@ -9,7 +9,7 @@ import { site } from "@/content/site";
 const visibleLinks = site.navigation;
 
 export function Header() {
-  const pathname = usePathname();
+  const pathname = usePathname().replace(/\/$/, "") || "/";
   const [menu, setMenu] = useState({ open: false, path: pathname });
   const open = menu.open && menu.path === pathname;
   const setOpen = (value: boolean) => setMenu({ open: value, path: pathname });

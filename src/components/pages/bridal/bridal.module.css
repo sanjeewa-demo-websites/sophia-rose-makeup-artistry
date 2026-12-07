@@ -110,3 +110,14 @@
   .faq { grid-template-columns:1fr; gap:1.5rem; padding:3.3rem 2%; }
   .cta { padding:2.75rem 1.15rem; }
 }
+
+@media (max-width:767px) {
+  .heroCopy > p:not(:first-child), .artistryCopy > p:not(:first-child), .journeyHeading > p,
+  .faqIntro > p:not(:first-child), .intro > p:not(:first-child), .elements p,
+  .journeySteps li > p:last-child, .faqItem > p, .cta > p:not(:first-child) { font-size:1rem; }
+  .heroFigure figcaption, .preparationFigure figcaption, .looks figcaption small, .disclosure { font-size:.75rem; }
+  .textLink { font-size:.875rem; }
+}
+@media (max-width:359px) {
+  .heroCopy h1 { font-size:clamp(3rem,12vw,3.5rem); }
+}
