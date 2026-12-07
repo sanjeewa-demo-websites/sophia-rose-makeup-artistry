@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sophia Rose Makeup Artistry
 
-## Getting Started
+Luxury editorial makeup artist portfolio. Phase 1 establishes the frontend foundation; the homepage itself will be built in phases 2–3 and polished in phase 4.
 
-First, run the development server:
+## Run locally
 
-```bash
+Requirements: Node.js 20.9+ (use a maintained LTS release), npm.
+
+```sh
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000. The initial route is a minimal brand preview, not the final homepage.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Quality checks
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```sh
+npm run lint
+npm run typecheck
+npm run build
+```
 
-## Learn More
+## Structure
 
-To learn more about Next.js, take a look at the following resources:
+- `src/app`: App Router, metadata, global design tokens, favicon.
+- `src/components/brand`: reusable brand components.
+- `src/components/ui`: shared layout primitives.
+- `src/components/home`: planned homepage sections.
+- `src/content`: typed, replaceable frontend content and image roles.
+- `public/brand`: SVG brand assets.
+- `public/images/home`: approved photography location.
+- `docs/ai`: phase status and handoff.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Fonts are bundled locally, so no live Google Fonts request is needed.
+No backend, database, booking submission, production deployment, or Payload integration is included yet.
+The preview is marked noindex until production approval. Do not add private credentials to Git.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Git workflow
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Develop on `dev`; never merge into `main` without approval.
+This checkpoint is local because the target GitHub repository was not accessible during phase 1. It must be reconciled with the actual remote contents before pushing.
