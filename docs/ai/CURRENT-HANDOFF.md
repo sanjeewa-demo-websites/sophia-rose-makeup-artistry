@@ -1,7 +1,7 @@
-# Handoff: Chat 2 → Chat 3
+# Handoff: Chat 3 → Chat 4
 
-Keep the current editorial visual design intact. Add selected portfolio with new distinct imagery, the experience section, testimonials only if real or clearly identified demo content, a booking CTA/contact section and footer. Activate #portfolio and #contact only once implemented; replace the temporary services CTA with the intended booking CTA when the destination exists. Do not invent contact details or represent generated photos as real client work.
+Homepage is complete. Preserve its current editorial luxury design; refine spacing, typography, responsiveness, interactions, accessibility, SEO and performance only where justified. Verify all links, mobile menu, gallery filters/viewer and demo inquiry form. Test representative widths 320, 390, 768, 1024, 1440 and large desktop. Run lint, typecheck and production build; capture updated previews.
 
-Current homepage uses Header, Hero, ArtistIntroduction, SignatureServices and EditorialImage components. Use the existing brand tokens and image strategy. Keep responsive checks at 320, 390, 768, 1024 and 1440 px.
+Do not create separate pages, CMS, live booking backend or production deployment yet. Keep robots noindex for staging. All eleven portraits are fictional generated demo assets, and testimonial is explicitly an example. Remove demo content and connect verified artist information before any real commercial launch. Review ESLint 9 compatibility before any upgrade.
 
-Homepage frontend only: no CMS, database, live booking backend, separate pages or deployment. GitHub remains unavailable; reconcile with remote before pushing. Local dev only.
+GitHub remains inaccessible; reconcile with remote before pushing. Local dev only; main untouched.

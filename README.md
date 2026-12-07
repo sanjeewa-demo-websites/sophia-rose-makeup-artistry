@@ -1,6 +1,6 @@
 # Sophia Rose Makeup Artistry
 
-Luxury editorial makeup artist portfolio. Phase 2 implements the navigation, hero, artist introduction and signature services. The remaining homepage sections will be developed in phase 3 and polished in phase 4.
+Luxury editorial makeup artist portfolio. Phase 3 completes the frontend homepage: navigation, hero, introduction, services, interactive portfolio, experience, example testimonial, demo booking inquiry and footer. Phase 4 is final polish and quality assurance.
 
 ## Run locally
 
@@ -11,7 +11,7 @@ npm ci
 npm run dev
 ```
 
-Open http://localhost:3000. The initial route shows the first three homepage sections. Booking, portfolio and footer are scheduled for phase 3.
+Open http://localhost:3000. The initial route shows the complete frontend homepage. Booking inquiries are demonstration-only: the form does not send or store information.
 
 ## Quality checks
 

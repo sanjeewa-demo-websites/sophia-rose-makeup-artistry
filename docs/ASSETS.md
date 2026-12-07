@@ -18,7 +18,7 @@
 | editorial | Fashion beauty portrait, considered composition | 3:4 |
 | gallery-01–06 | Six distinct makeup looks with diverse skin tones and styling | 3:4 |
 
-Final images must be original or appropriately licensed. Identify AI-generated photographs as illustrative demo imagery, not client work. Do not publish false credentials, endorsements, or testimonials. The five phase-2 images are now mounted and verified. Gallery images remain for phase 3.
+Final images must be original or appropriately licensed. Identify AI-generated photographs as illustrative demo imagery, not client work. Do not publish false credentials, endorsements, or testimonials. All eleven homepage images are mounted and verified.
 
 ## Phase 2 demo images
 
@@ -31,3 +31,16 @@ All five are original AI-generated illustrations of fictional people, not actual
 | bridal.webp | Olive-skinned bride in a veil, champagne eye makeup, ivory daylight |
 | soft-glam.webp | Deep brown skin, peach-bronze makeup, warm taupe silk |
 | editorial.webp | Freckled red-haired fashion model, graphic eyeliner, sculptural ivory garment |
+
+## Phase 3 portfolio images
+
+Generated original illustrative beauty portraits using the following briefs. Converted to WebP for website use; the public gallery is explicitly labeled demo imagery.
+
+| File | Generation brief |
+|---|---|
+| gallery-01.webp | East Asian bridal beauty, sheer ivory veil, delicate pink blush |
+| gallery-02.webp | Dark-skinned beauty profile, bronze eyes, glossy neutral lips, black silk |
+| gallery-03.webp | Olive skin, wavy chestnut hair, peach-champagne soft glam |
+| gallery-04.webp | South Asian fashion portrait, sculptural eyeliner, burgundy lipstick |
+| gallery-05.webp | Curly-haired bride, rose lip, pearl earrings, ivory gown |
+| gallery-06.webp | Freckled blonde editorial profile, golden accent, sculptural neutral fabric |

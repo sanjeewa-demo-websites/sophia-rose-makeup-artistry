@@ -4,9 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { Arrow } from "@/components/ui/arrow";
 import { site } from "@/content/site";
 
-const visibleLinks = site.navigation.filter(({ href }) =>
-  ["#home", "#about", "#services"].includes(href),
-);
+const visibleLinks = site.navigation;
 
 export function Header() {
   const [open, setOpen] = useState(false);
@@ -35,7 +33,7 @@ export function Header() {
         <nav className="desktop-navigation" aria-label="Main navigation">
           {visibleLinks.map(({ label, href }) => <a key={href} href={href}>{label}</a>)}
         </nav>
-        <a className="header-cta" href="#services">Discover services <Arrow diagonal /></a>
+        <a className="header-cta" href="#contact">Book your experience <Arrow diagonal /></a>
         <button
           ref={menuButton}
           className="mobile-menu-toggle"
@@ -55,7 +53,7 @@ export function Header() {
             <span>{label}</span><small>0{index + 1}</small>
           </a>
         ))}
-        <a className="mobile-services-link" href="#services" onClick={() => setOpen(false)}>Discover services <Arrow diagonal /></a>
+        <a className="mobile-services-link" href="#contact" onClick={() => setOpen(false)}>Book your experience <Arrow diagonal /></a>
       </nav>
     </header>
   );
