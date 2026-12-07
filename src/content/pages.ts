@@ -14,19 +14,6 @@ export type EditorialPageContent = {
 
 /** Real routes, with curated introductory content until each page's dedicated phase. */
 export const pages = {
-  about: {
-    label: "Meet the artist",
-    title: "Beauty is",
-    accent: "personal.",
-    description: "A thoughtful approach to makeup, rooted in the belief that the most beautiful look is the one that feels unmistakably yours.",
-    image: homepageImageSlots[1],
-    note: "The philosophy · 01",
-    primary: { label: "Discover my approach", href: "/#experience", description: "A little insight into the artistry process." },
-    related: [
-      { label: "Signature services", href: "/services", description: "Find the look that feels right for your occasion." },
-      { label: "Selected portfolio", href: "/portfolio", description: "Explore the visual language of Sophia Rose." },
-    ],
-  },
   services: {
     label: "The beauty menu",
     title: "Beauty for",
